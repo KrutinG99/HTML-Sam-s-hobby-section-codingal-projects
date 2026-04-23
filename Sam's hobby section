@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+  <body class="container">
+  <div class="container">
+    <h2>Sam's Hobby's Section</h2>
+<div style="text-align: center;">
+  <div style="display: inline-block;">
+    <img src="image copy 3.png" alt="My precious Hobby" style="width: 50%;">
+    <p style="text-align: center;"><strong>Reading</strong></p>
+  </div>
+</div>
+<div style="text-align: left;">
+  <div style="display: inline-block;">
+    <img src="image copy 7.png" alt="My precious Hobby" style="width: 50%;">
+    <p style="text-align: left;"><strong>Swimming</strong></p>
+  </div>
+</div>
+<div style="text-align: right;">
+  <div style="display: inline-block;">
+    <img src="image copy 4.png" alt="My precious Hobby" style="width: 50%;">
+    <p style="text-align: right;"><strong>Arts and Crafts</strong></p>
+  </div>
+</div>
+<div style="text-align: left;">
+  <div style="display: inline-block;">
+    <img src="image copy 5.png" alt="My precious Hobby" style="width: 50%;">
+    <p style="text-align: left;"><strong>Watering Plants</strong></p>
+  </div>
+</div>
+<div style="text-align: right;">
+  <div style="display: inline-block;">
+    <img src="image copy 6.png" alt="My precious Hobby" style="width: 50%;">
+    <p style="text-align: right;"><strong>Playing Instrumental Music</strong></p>
+  </div>
+</div>
